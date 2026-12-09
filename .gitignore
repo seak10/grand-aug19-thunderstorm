@@ -1,0 +1,18 @@
+# Large raw/reconstructed/cached data (kept on cluster only)
+*.log
+*.yaml
+*.yml
+*.npz
+*.npy
+*.root
+*.tsv
+*.tsv.gz
+*.csv
+*.json
+
+# Python / OS / Editor artifacts
+__pycache__/
+*.py[cod]
+.DS_Store
+.ipynb_checkpoints/
+logs/
